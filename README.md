@@ -121,21 +121,6 @@ New labs, scripts, playbooks and integrations will be added progressively.
 
 This project is licensed under the [MIT License](LICENSE).
 
-## 👨‍💻 Author
-
-**Anderson Martinez Virviescas**
-
-Network Administrator | Network Automation | NetDevOps | DevNet | Linux | Cybersecurity
-
-GitHub: [@andersonmavi30](https://github.com/andersonmavi30)
-
----
-
-> Part of my Network Automation and NetDevOps portfolio.
-
-
----
-
 ## 🧭 Current repository scope
 
 Multi-vendor load-balancer and ADC automation with F5 BIG-IP, A10 ACOS/Thunder and Citrix NetScaler.
