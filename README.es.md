@@ -133,3 +133,17 @@ GitHub: [@andersonmavi30](https://github.com/andersonmavi30)
 ---
 
 > Parte de mi portafolio de Network Automation y NetDevOps.
+
+
+---
+
+## 🧭 Alcance actual del repositorio
+
+Automatización multivendor de balanceadores y ADC con F5 BIG-IP, A10 ACOS/Thunder y Citrix NetScaler.
+
+Este README se mantiene alineado con la implementación y la estructura documental actual del repositorio. Las contribuciones, experimentos y mejoras deben conservar la reproducibilidad, la seguridad y una intención operativa clara.
+
+## ✍️ Autor
+
+**Anderson Martinez Virviescas**  
+*Network Administrator | Firewall Administrator | Linux Administrator | NetDevOps - Network Automation Specialist*
